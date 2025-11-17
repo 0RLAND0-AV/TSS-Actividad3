@@ -1,16 +1,16 @@
 # ==========================================
 # CONFIGURACIÓN DE LA SIMULACIÓN
 # ==========================================
-ANCHO_GRID = 12
-ALTO_GRID = 12
+ANCHO_GRID = 10
+ALTO_GRID = 10
 CANTIDAD_SUCIEDAD = {
-    'leve': 6,      # Valor 1
+    'leve': 5,      # Valor 1
     'moderada': 4,  # Valor 2
     'severa': 3,    # Valor 3
-    'toxica': 2     # Valor 5
+    'toxica': 1     # Valor 5
 }
 MAX_PASOS = 150
-TIEMPO_ESPERA = 0.05
+TIEMPO_ESPERA = 0.01
 RADIO_VISION = 4
 
 # Estilo Visual (DARK MODE)
@@ -142,7 +142,6 @@ class Entorno:
         if self.es_valido(nx, ny):
             ag.x, ag.y = nx, ny
 
-# --- VISUALIZACIÓN DARK MODE ---
 class VisualizadorDark:
     def __init__(self, env, ag):
         self.env = env
